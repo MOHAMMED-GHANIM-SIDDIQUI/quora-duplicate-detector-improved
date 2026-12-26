@@ -1,3 +1,5 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/MOHAMMED-GHANIM-SIDDIQUI/main/assets/quora-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/MOHAMMED-GHANIM-SIDDIQUI/main/assets/quora-light.svg" width="100%" alt="Duplicate questions"></picture>
+
 # Quora Duplicate Question Detector
 
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -50,7 +52,7 @@ Example:
 
 ## What Makes This Version Better
 
-This repository is an improved version of the original project. The codebase was refactored, the Streamlit app was redesigned, and modern NLP scoring options were added.
+This repository is an improved version of [the original project by BIRJUNG](https://github.com/BIRJUNG/-Project--Quora-Duplicate-Question-Detection-with-streamlit). The codebase was refactored, the Streamlit app was redesigned, and modern NLP scoring options were added.
 
 | Original | Improved Version |
 | --- | --- |
