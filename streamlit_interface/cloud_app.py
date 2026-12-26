@@ -43,7 +43,7 @@ EXAMPLES = {
 
 
 st.set_page_config(
-    page_title="Quora Duplicate AI",
+    page_title="Duplicate Question Checker",
     page_icon="Q",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -166,10 +166,9 @@ def score_batch(frame: pd.DataFrame) -> pd.DataFrame:
 st.markdown(
     """
     <div class="hero">
-        <h1>Quora Duplicate AI</h1>
+        <h1>Duplicate Question Checker</h1>
         <p>
-            A cloud-ready semantic question matcher by Mohammed Ghanim Siddiqui.
-            Compare question pairs, inspect similarity signals, and score CSV uploads.
+            Checks whether two questions have the same meaning, one pair at a time or from a CSV file.
         </p>
     </div>
     """,
@@ -177,8 +176,8 @@ st.markdown(
 )
 
 st.sidebar.title("App Mode")
-st.sidebar.success("Cloud deployment mode")
-st.sidebar.caption("Fast startup, lightweight semantic scoring")
+st.sidebar.success("Online version")
+st.sidebar.caption("Uses a lighter model so that it starts quickly.")
 st.sidebar.caption("Full transformer/XGBoost pipeline remains in the repository for local use.")
 
 tab_single, tab_batch, tab_about = st.tabs(["Single Prediction", "Batch Prediction", "About"])

@@ -69,7 +69,7 @@ EXAMPLES = {
 
 
 st.set_page_config(
-    page_title="Quora Duplicate AI",
+    page_title="Duplicate Question Checker",
     page_icon="Q",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -494,7 +494,7 @@ def render_result(result: dict, threshold: float) -> None:
         <div class="result {css_class}">
             <div class="result-topline">
                 <div>
-                    <div class="section-kicker">AI verdict</div>
+                    <div class="section-kicker">Result</div>
                     <div class="result-label">{icon} {result["label"]}</div>
                     <div class="small-note">Decision threshold: <b>{threshold:.3f}</b></div>
                 </div>
@@ -531,9 +531,9 @@ st.markdown(
     """
     <div class="hero">
         <div class="cyber-pill">AI SIMILARITY INTELLIGENCE</div>
-        <h1>Quora Duplicate AI</h1>
+        <h1>Duplicate Question Checker</h1>
         <p>
-            Detect duplicate questions with a fast recall-first matching experience.
+            Checks whether two questions have the same meaning.
         </p>
         <div class="creator-line">Built by <span>Mohammed Ghanim Siddiqui</span></div>
     </div>
@@ -541,9 +541,9 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-st.sidebar.markdown("### ⚡ Quora Duplicate AI")
+st.sidebar.markdown("### Duplicate Question Checker")
 st.sidebar.markdown("**By Mohammed Ghanim Siddiqui**")
-st.sidebar.caption("Premium cloud interface")
+st.sidebar.caption("Online version")
 st.sidebar.markdown("---")
 st.sidebar.markdown("#### 🎛️ Modes")
 st.sidebar.write("Single pair scoring")
@@ -556,7 +556,7 @@ st.sidebar.caption("Full transformer/XGBoost pipeline remains in the repository 
 tab_single, tab_batch, tab_about = st.tabs(["Single Prediction", "Batch Prediction", "About"])
 
 with tab_single:
-    st.markdown('<div class="section-kicker">Live analyzer</div>', unsafe_allow_html=True)
+    st.markdown('<div class="section-kicker">Compare two questions</div>', unsafe_allow_html=True)
     st.subheader("Check Question Similarity")
     selected_example = st.selectbox("Try an example", list(EXAMPLES.keys()))
     default_q1, default_q2 = EXAMPLES[selected_example]
@@ -613,7 +613,7 @@ with tab_single:
             metrics[3].metric("Content Overlap", f"{result['content_overlap']:.3f}")
 
 with tab_batch:
-    st.markdown('<div class="section-kicker">Bulk intelligence</div>', unsafe_allow_html=True)
+    st.markdown('<div class="section-kicker">Many questions at once</div>', unsafe_allow_html=True)
     st.subheader("Batch Prediction")
     st.markdown('<div class="small-note">Upload a CSV containing `question1` and `question2` columns.</div>', unsafe_allow_html=True)
 
@@ -674,7 +674,7 @@ with tab_batch:
                     )
 
 with tab_about:
-    st.markdown('<div class="section-kicker">Product brief</div>', unsafe_allow_html=True)
+    st.markdown('<div class="section-kicker">About</div>', unsafe_allow_html=True)
     st.subheader("About this deployment")
     st.write(
         "This public Streamlit deployment uses a lightweight semantic scoring engine "
